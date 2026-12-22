@@ -35,6 +35,7 @@
 |  |
 | ------- |
 | [0344-reverse-string](https://github.com/Priyanshusingh-007/leetcode-solutions/tree/master/0344-reverse-string) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Priyanshusingh-007/leetcode-solutions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Array
 |  |
 | ------- |
@@ -43,6 +44,7 @@
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/Priyanshusingh-007/leetcode-solutions/tree/master/0001-two-sum) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Priyanshusingh-007/leetcode-solutions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -51,4 +53,16 @@
 |  |
 | ------- |
 | [0206-reverse-linked-list](https://github.com/Priyanshusingh-007/leetcode-solutions/tree/master/0206-reverse-linked-list) |
+## Greedy
+|  |
+| ------- |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Priyanshusingh-007/leetcode-solutions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+## Sorting
+|  |
+| ------- |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Priyanshusingh-007/leetcode-solutions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+## Counting
+|  |
+| ------- |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Priyanshusingh-007/leetcode-solutions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 <!---LeetCode Topics End-->
