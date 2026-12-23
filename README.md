@@ -14,6 +14,7 @@
 | ------- |
 | [0070-climbing-stairs](https://github.com/Priyanshusingh-007/leetcode-solutions/tree/master/0070-climbing-stairs) |
 | [0509-fibonacci-number](https://github.com/Priyanshusingh-007/leetcode-solutions/tree/master/0509-fibonacci-number) |
+| [2262-total-appeal-of-a-string](https://github.com/Priyanshusingh-007/leetcode-solutions/tree/master/2262-total-appeal-of-a-string) |
 ## Recursion
 |  |
 | ------- |
@@ -39,6 +40,7 @@
 |  |
 | ------- |
 | [0344-reverse-string](https://github.com/Priyanshusingh-007/leetcode-solutions/tree/master/0344-reverse-string) |
+| [2262-total-appeal-of-a-string](https://github.com/Priyanshusingh-007/leetcode-solutions/tree/master/2262-total-appeal-of-a-string) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Priyanshusingh-007/leetcode-solutions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Array
 |  |
@@ -53,6 +55,7 @@
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/Priyanshusingh-007/leetcode-solutions/tree/master/0001-two-sum) |
+| [2262-total-appeal-of-a-string](https://github.com/Priyanshusingh-007/leetcode-solutions/tree/master/2262-total-appeal-of-a-string) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Priyanshusingh-007/leetcode-solutions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Bit Manipulation
 |  |
