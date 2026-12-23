@@ -30,6 +30,7 @@
 ## Two Pointers
 |  |
 | ------- |
+| [0027-remove-element](https://github.com/Priyanshusingh-007/leetcode-solutions/tree/master/0027-remove-element) |
 | [0344-reverse-string](https://github.com/Priyanshusingh-007/leetcode-solutions/tree/master/0344-reverse-string) |
 ## String
 |  |
@@ -40,6 +41,7 @@
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/Priyanshusingh-007/leetcode-solutions/tree/master/0001-two-sum) |
+| [0027-remove-element](https://github.com/Priyanshusingh-007/leetcode-solutions/tree/master/0027-remove-element) |
 | [0136-single-number](https://github.com/Priyanshusingh-007/leetcode-solutions/tree/master/0136-single-number) |
 ## Hash Table
 |  |
