@@ -30,6 +30,7 @@
 ## Two Pointers
 |  |
 | ------- |
+| [0015-3sum](https://github.com/Priyanshusingh-007/leetcode-solutions/tree/master/0015-3sum) |
 | [0027-remove-element](https://github.com/Priyanshusingh-007/leetcode-solutions/tree/master/0027-remove-element) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Priyanshusingh-007/leetcode-solutions/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0344-reverse-string](https://github.com/Priyanshusingh-007/leetcode-solutions/tree/master/0344-reverse-string) |
@@ -42,6 +43,7 @@
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/Priyanshusingh-007/leetcode-solutions/tree/master/0001-two-sum) |
+| [0015-3sum](https://github.com/Priyanshusingh-007/leetcode-solutions/tree/master/0015-3sum) |
 | [0027-remove-element](https://github.com/Priyanshusingh-007/leetcode-solutions/tree/master/0027-remove-element) |
 | [0136-single-number](https://github.com/Priyanshusingh-007/leetcode-solutions/tree/master/0136-single-number) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Priyanshusingh-007/leetcode-solutions/tree/master/0167-two-sum-ii-input-array-is-sorted) |
@@ -66,6 +68,7 @@
 ## Sorting
 |  |
 | ------- |
+| [0015-3sum](https://github.com/Priyanshusingh-007/leetcode-solutions/tree/master/0015-3sum) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Priyanshusingh-007/leetcode-solutions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Counting
 |  |
