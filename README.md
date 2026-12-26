@@ -10,6 +10,7 @@
 | [0319-bulb-switcher](https://github.com/Priyanshusingh-007/leetcode-solutions/tree/master/0319-bulb-switcher) |
 | [0326-power-of-three](https://github.com/Priyanshusingh-007/leetcode-solutions/tree/master/0326-power-of-three) |
 | [0509-fibonacci-number](https://github.com/Priyanshusingh-007/leetcode-solutions/tree/master/0509-fibonacci-number) |
+| [0672-bulb-switcher-ii](https://github.com/Priyanshusingh-007/leetcode-solutions/tree/master/0672-bulb-switcher-ii) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -69,6 +70,7 @@
 | ------- |
 | [0136-single-number](https://github.com/Priyanshusingh-007/leetcode-solutions/tree/master/0136-single-number) |
 | [0231-power-of-two](https://github.com/Priyanshusingh-007/leetcode-solutions/tree/master/0231-power-of-two) |
+| [0672-bulb-switcher-ii](https://github.com/Priyanshusingh-007/leetcode-solutions/tree/master/0672-bulb-switcher-ii) |
 ## Linked List
 |  |
 | ------- |
@@ -104,4 +106,12 @@
 |  |
 | ------- |
 | [0042-trapping-rain-water](https://github.com/Priyanshusingh-007/leetcode-solutions/tree/master/0042-trapping-rain-water) |
+## Depth-First Search
+|  |
+| ------- |
+| [0672-bulb-switcher-ii](https://github.com/Priyanshusingh-007/leetcode-solutions/tree/master/0672-bulb-switcher-ii) |
+## Breadth-First Search
+|  |
+| ------- |
+| [0672-bulb-switcher-ii](https://github.com/Priyanshusingh-007/leetcode-solutions/tree/master/0672-bulb-switcher-ii) |
 <!---LeetCode Topics End-->
