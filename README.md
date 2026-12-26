@@ -59,12 +59,14 @@
 | [0136-single-number](https://github.com/Priyanshusingh-007/leetcode-solutions/tree/master/0136-single-number) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Priyanshusingh-007/leetcode-solutions/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [2164-sort-even-and-odd-indices-independently](https://github.com/Priyanshusingh-007/leetcode-solutions/tree/master/2164-sort-even-and-odd-indices-independently) |
+| [3842-toggle-light-bulbs](https://github.com/Priyanshusingh-007/leetcode-solutions/tree/master/3842-toggle-light-bulbs) |
 ## Hash Table
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/Priyanshusingh-007/leetcode-solutions/tree/master/0001-two-sum) |
 | [2262-total-appeal-of-a-string](https://github.com/Priyanshusingh-007/leetcode-solutions/tree/master/2262-total-appeal-of-a-string) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Priyanshusingh-007/leetcode-solutions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+| [3842-toggle-light-bulbs](https://github.com/Priyanshusingh-007/leetcode-solutions/tree/master/3842-toggle-light-bulbs) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -86,6 +88,7 @@
 | [0088-merge-sorted-array](https://github.com/Priyanshusingh-007/leetcode-solutions/tree/master/0088-merge-sorted-array) |
 | [2164-sort-even-and-odd-indices-independently](https://github.com/Priyanshusingh-007/leetcode-solutions/tree/master/2164-sort-even-and-odd-indices-independently) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Priyanshusingh-007/leetcode-solutions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+| [3842-toggle-light-bulbs](https://github.com/Priyanshusingh-007/leetcode-solutions/tree/master/3842-toggle-light-bulbs) |
 ## Counting
 |  |
 | ------- |
@@ -114,4 +117,8 @@
 |  |
 | ------- |
 | [0672-bulb-switcher-ii](https://github.com/Priyanshusingh-007/leetcode-solutions/tree/master/0672-bulb-switcher-ii) |
+## Simulation
+|  |
+| ------- |
+| [3842-toggle-light-bulbs](https://github.com/Priyanshusingh-007/leetcode-solutions/tree/master/3842-toggle-light-bulbs) |
 <!---LeetCode Topics End-->
