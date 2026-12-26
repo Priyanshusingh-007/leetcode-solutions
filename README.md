@@ -60,6 +60,7 @@
 | [0088-merge-sorted-array](https://github.com/Priyanshusingh-007/leetcode-solutions/tree/master/0088-merge-sorted-array) |
 | [0136-single-number](https://github.com/Priyanshusingh-007/leetcode-solutions/tree/master/0136-single-number) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Priyanshusingh-007/leetcode-solutions/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [1929-concatenation-of-array](https://github.com/Priyanshusingh-007/leetcode-solutions/tree/master/1929-concatenation-of-array) |
 | [2164-sort-even-and-odd-indices-independently](https://github.com/Priyanshusingh-007/leetcode-solutions/tree/master/2164-sort-even-and-odd-indices-independently) |
 | [3842-toggle-light-bulbs](https://github.com/Priyanshusingh-007/leetcode-solutions/tree/master/3842-toggle-light-bulbs) |
 ## Hash Table
@@ -123,5 +124,6 @@
 ## Simulation
 |  |
 | ------- |
+| [1929-concatenation-of-array](https://github.com/Priyanshusingh-007/leetcode-solutions/tree/master/1929-concatenation-of-array) |
 | [3842-toggle-light-bulbs](https://github.com/Priyanshusingh-007/leetcode-solutions/tree/master/3842-toggle-light-bulbs) |
 <!---LeetCode Topics End-->
