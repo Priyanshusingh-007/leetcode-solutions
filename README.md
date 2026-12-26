@@ -11,6 +11,7 @@
 | [0326-power-of-three](https://github.com/Priyanshusingh-007/leetcode-solutions/tree/master/0326-power-of-three) |
 | [0509-fibonacci-number](https://github.com/Priyanshusingh-007/leetcode-solutions/tree/master/0509-fibonacci-number) |
 | [0672-bulb-switcher-ii](https://github.com/Priyanshusingh-007/leetcode-solutions/tree/master/0672-bulb-switcher-ii) |
+| [0779-k-th-symbol-in-grammar](https://github.com/Priyanshusingh-007/leetcode-solutions/tree/master/0779-k-th-symbol-in-grammar) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -26,6 +27,7 @@
 | [0231-power-of-two](https://github.com/Priyanshusingh-007/leetcode-solutions/tree/master/0231-power-of-two) |
 | [0326-power-of-three](https://github.com/Priyanshusingh-007/leetcode-solutions/tree/master/0326-power-of-three) |
 | [0509-fibonacci-number](https://github.com/Priyanshusingh-007/leetcode-solutions/tree/master/0509-fibonacci-number) |
+| [0779-k-th-symbol-in-grammar](https://github.com/Priyanshusingh-007/leetcode-solutions/tree/master/0779-k-th-symbol-in-grammar) |
 ## Memoization
 |  |
 | ------- |
@@ -73,6 +75,7 @@
 | [0136-single-number](https://github.com/Priyanshusingh-007/leetcode-solutions/tree/master/0136-single-number) |
 | [0231-power-of-two](https://github.com/Priyanshusingh-007/leetcode-solutions/tree/master/0231-power-of-two) |
 | [0672-bulb-switcher-ii](https://github.com/Priyanshusingh-007/leetcode-solutions/tree/master/0672-bulb-switcher-ii) |
+| [0779-k-th-symbol-in-grammar](https://github.com/Priyanshusingh-007/leetcode-solutions/tree/master/0779-k-th-symbol-in-grammar) |
 ## Linked List
 |  |
 | ------- |
