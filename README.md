@@ -70,6 +70,7 @@
 | [1929-concatenation-of-array](https://github.com/Priyanshusingh-007/leetcode-solutions/tree/master/1929-concatenation-of-array) |
 | [2164-sort-even-and-odd-indices-independently](https://github.com/Priyanshusingh-007/leetcode-solutions/tree/master/2164-sort-even-and-odd-indices-independently) |
 | [3842-toggle-light-bulbs](https://github.com/Priyanshusingh-007/leetcode-solutions/tree/master/3842-toggle-light-bulbs) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/Priyanshusingh-007/leetcode-solutions/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Hash Table
 |  |
 | ------- |
@@ -176,4 +177,8 @@
 |  |
 | ------- |
 | [0075-sort-colors](https://github.com/Priyanshusingh-007/leetcode-solutions/tree/master/0075-sort-colors) |
+## Prefix Sum
+|  |
+| ------- |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/Priyanshusingh-007/leetcode-solutions/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 <!---LeetCode Topics End-->
