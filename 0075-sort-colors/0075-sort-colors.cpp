@@ -1,21 +1,27 @@
 class Solution {
 public:
-    void sortColors(vector<int>& nums) {
-        int low = 0;               
-        int mid = 0;               
-        int high = nums.size() - 1; 
-        while (mid <= high) {
-            if (nums[mid] == 0) {
-                swap(nums[low], nums[mid]);
-                low++;
-                mid++;
-            } else if (nums[mid] == 1) {
-                mid++;
-            } else { 
-                swap(nums[mid], nums[high]);
-                high--;
-                
+    int partition(vector<int>& nums, int l, int h) {
+        int pivot = nums[h];
+        int p = l;
+        for (int i = l; i < h; i++) {
+            if (nums[i] < pivot) {
+                swap(nums[i], nums[p]);
+                p++;
             }
         }
+        swap(nums[p], nums[h]);
+        return p;
+    }
+
+    void quickSort(vector<int>& nums, int l, int h) {
+        if (l < h) {
+            int p = partition(nums, l, h);
+            quickSort(nums, l, p - 1);
+            quickSort(nums, p + 1, h);
+        }
+    }
+
+    void sortColors(vector<int>& nums) {
+        quickSort(nums, 0, nums.size() - 1);
     }
 };
