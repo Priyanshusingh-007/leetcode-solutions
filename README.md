@@ -64,6 +64,7 @@
 | [0088-merge-sorted-array](https://github.com/Priyanshusingh-007/leetcode-solutions/tree/master/0088-merge-sorted-array) |
 | [0136-single-number](https://github.com/Priyanshusingh-007/leetcode-solutions/tree/master/0136-single-number) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Priyanshusingh-007/leetcode-solutions/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0912-sort-an-array](https://github.com/Priyanshusingh-007/leetcode-solutions/tree/master/0912-sort-an-array) |
 | [1929-concatenation-of-array](https://github.com/Priyanshusingh-007/leetcode-solutions/tree/master/1929-concatenation-of-array) |
 | [2164-sort-even-and-odd-indices-independently](https://github.com/Priyanshusingh-007/leetcode-solutions/tree/master/2164-sort-even-and-odd-indices-independently) |
 | [3842-toggle-light-bulbs](https://github.com/Priyanshusingh-007/leetcode-solutions/tree/master/3842-toggle-light-bulbs) |
@@ -94,6 +95,7 @@
 | ------- |
 | [0015-3sum](https://github.com/Priyanshusingh-007/leetcode-solutions/tree/master/0015-3sum) |
 | [0088-merge-sorted-array](https://github.com/Priyanshusingh-007/leetcode-solutions/tree/master/0088-merge-sorted-array) |
+| [0912-sort-an-array](https://github.com/Priyanshusingh-007/leetcode-solutions/tree/master/0912-sort-an-array) |
 | [2164-sort-even-and-odd-indices-independently](https://github.com/Priyanshusingh-007/leetcode-solutions/tree/master/2164-sort-even-and-odd-indices-independently) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Priyanshusingh-007/leetcode-solutions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3842-toggle-light-bulbs](https://github.com/Priyanshusingh-007/leetcode-solutions/tree/master/3842-toggle-light-bulbs) |
@@ -139,4 +141,28 @@
 |  |
 | ------- |
 | [0022-generate-parentheses](https://github.com/Priyanshusingh-007/leetcode-solutions/tree/master/0022-generate-parentheses) |
+## Divide and Conquer
+|  |
+| ------- |
+| [0912-sort-an-array](https://github.com/Priyanshusingh-007/leetcode-solutions/tree/master/0912-sort-an-array) |
+## Heap (Priority Queue)
+|  |
+| ------- |
+| [0912-sort-an-array](https://github.com/Priyanshusingh-007/leetcode-solutions/tree/master/0912-sort-an-array) |
+## Merge Sort
+|  |
+| ------- |
+| [0912-sort-an-array](https://github.com/Priyanshusingh-007/leetcode-solutions/tree/master/0912-sort-an-array) |
+## Bucket Sort
+|  |
+| ------- |
+| [0912-sort-an-array](https://github.com/Priyanshusingh-007/leetcode-solutions/tree/master/0912-sort-an-array) |
+## Radix Sort
+|  |
+| ------- |
+| [0912-sort-an-array](https://github.com/Priyanshusingh-007/leetcode-solutions/tree/master/0912-sort-an-array) |
+## Counting Sort
+|  |
+| ------- |
+| [0912-sort-an-array](https://github.com/Priyanshusingh-007/leetcode-solutions/tree/master/0912-sort-an-array) |
 <!---LeetCode Topics End-->
