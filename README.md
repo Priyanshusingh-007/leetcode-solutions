@@ -21,6 +21,7 @@
 | [0070-climbing-stairs](https://github.com/Priyanshusingh-007/leetcode-solutions/tree/master/0070-climbing-stairs) |
 | [0509-fibonacci-number](https://github.com/Priyanshusingh-007/leetcode-solutions/tree/master/0509-fibonacci-number) |
 | [2262-total-appeal-of-a-string](https://github.com/Priyanshusingh-007/leetcode-solutions/tree/master/2262-total-appeal-of-a-string) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/Priyanshusingh-007/leetcode-solutions/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 ## Recursion
 |  |
 | ------- |
@@ -69,6 +70,7 @@
 | [0912-sort-an-array](https://github.com/Priyanshusingh-007/leetcode-solutions/tree/master/0912-sort-an-array) |
 | [1929-concatenation-of-array](https://github.com/Priyanshusingh-007/leetcode-solutions/tree/master/1929-concatenation-of-array) |
 | [2164-sort-even-and-odd-indices-independently](https://github.com/Priyanshusingh-007/leetcode-solutions/tree/master/2164-sort-even-and-odd-indices-independently) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/Priyanshusingh-007/leetcode-solutions/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 | [3842-toggle-light-bulbs](https://github.com/Priyanshusingh-007/leetcode-solutions/tree/master/3842-toggle-light-bulbs) |
 | [3964-minimum-lights-to-illuminate-a-road](https://github.com/Priyanshusingh-007/leetcode-solutions/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Hash Table
@@ -85,6 +87,7 @@
 | [0231-power-of-two](https://github.com/Priyanshusingh-007/leetcode-solutions/tree/master/0231-power-of-two) |
 | [0672-bulb-switcher-ii](https://github.com/Priyanshusingh-007/leetcode-solutions/tree/master/0672-bulb-switcher-ii) |
 | [0779-k-th-symbol-in-grammar](https://github.com/Priyanshusingh-007/leetcode-solutions/tree/master/0779-k-th-symbol-in-grammar) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/Priyanshusingh-007/leetcode-solutions/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 ## Linked List
 |  |
 | ------- |
@@ -181,4 +184,16 @@
 |  |
 | ------- |
 | [3964-minimum-lights-to-illuminate-a-road](https://github.com/Priyanshusingh-007/leetcode-solutions/tree/master/3964-minimum-lights-to-illuminate-a-road) |
+## Graph Theory
+|  |
+| ------- |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/Priyanshusingh-007/leetcode-solutions/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
+## Topological Sort
+|  |
+| ------- |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/Priyanshusingh-007/leetcode-solutions/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
+## Bitmask
+|  |
+| ------- |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/Priyanshusingh-007/leetcode-solutions/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 <!---LeetCode Topics End-->
