@@ -52,6 +52,7 @@
 | ------- |
 | [0022-generate-parentheses](https://github.com/Priyanshusingh-007/leetcode-solutions/tree/master/0022-generate-parentheses) |
 | [0344-reverse-string](https://github.com/Priyanshusingh-007/leetcode-solutions/tree/master/0344-reverse-string) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/Priyanshusingh-007/leetcode-solutions/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2262-total-appeal-of-a-string](https://github.com/Priyanshusingh-007/leetcode-solutions/tree/master/2262-total-appeal-of-a-string) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Priyanshusingh-007/leetcode-solutions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3894-traffic-signal-color](https://github.com/Priyanshusingh-007/leetcode-solutions/tree/master/3894-traffic-signal-color) |
@@ -69,6 +70,7 @@
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Priyanshusingh-007/leetcode-solutions/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0912-sort-an-array](https://github.com/Priyanshusingh-007/leetcode-solutions/tree/master/0912-sort-an-array) |
 | [1929-concatenation-of-array](https://github.com/Priyanshusingh-007/leetcode-solutions/tree/master/1929-concatenation-of-array) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/Priyanshusingh-007/leetcode-solutions/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2164-sort-even-and-odd-indices-independently](https://github.com/Priyanshusingh-007/leetcode-solutions/tree/master/2164-sort-even-and-odd-indices-independently) |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/Priyanshusingh-007/leetcode-solutions/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 | [3842-toggle-light-bulbs](https://github.com/Priyanshusingh-007/leetcode-solutions/tree/master/3842-toggle-light-bulbs) |
@@ -77,6 +79,7 @@
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/Priyanshusingh-007/leetcode-solutions/tree/master/0001-two-sum) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/Priyanshusingh-007/leetcode-solutions/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2262-total-appeal-of-a-string](https://github.com/Priyanshusingh-007/leetcode-solutions/tree/master/2262-total-appeal-of-a-string) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Priyanshusingh-007/leetcode-solutions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3842-toggle-light-bulbs](https://github.com/Priyanshusingh-007/leetcode-solutions/tree/master/3842-toggle-light-bulbs) |
@@ -109,6 +112,7 @@
 ## Counting
 |  |
 | ------- |
+| [2053-kth-distinct-string-in-an-array](https://github.com/Priyanshusingh-007/leetcode-solutions/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Priyanshusingh-007/leetcode-solutions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Binary Search
 |  |
